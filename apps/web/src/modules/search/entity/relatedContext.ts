@@ -38,7 +38,7 @@ import {relatedPaths} from './relatedPaths'
 // tabs use — so what she is told is what the tab would show.
 
 /** Rows per list. A list row is ~300 characters; three lists stay well inside the context budget. */
-export const RELATED_ROWS_PER_LIST = 12
+export const RELATED_ROWS_PER_LIST = 20
 
 interface LoadedList {
     total: number
